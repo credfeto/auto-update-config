@@ -10,23 +10,23 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 
 ## [Unreleased]
 ### Security
-- Pinned GitHub Actions in workflows to immutable commit SHAs instead of mutable tags, preventing upstream tag repointing (accidental or malicious) from silently changing executed code
+- Pinned GitHub Actions to commit SHAs so upstream tag repointing cannot change executed code
 ### Added
 - Added .ai-instructions with reminder to wire new environment variables into workflow env blocks
 - Refactored Python scripts to use dependency injection and added pytest test suite
-- Split test classes into one-per-file and documented convention in ai/local/python-tests.instructions.md
+- Split test classes one-per-file; documented convention in ai/local/python-tests.instructions.md
 - GitHubActionsTestLogger package to packages.json
 
 ### Fixed
 - Pass ALWAYS_COLLABORATORS secret to workflow so collaborator invites are actually sent
 - Improved logging for collaborator invite step
 - Fixed obsolete pylint options in super-linter config that caused lint-code check to fail
-- Copy .yamllint.yml to all managed repos to prevent yamllint using default settings and blocking commits via pre-commit hook
+- Copy .yamllint.yml to all managed repos so yamllint does not use defaults and block commits
 - Removed unnecessary flake8 F401 and F841 ignores that are no longer needed
 - Removed unnecessary pylint suppressions that are no longer needed
-- Fixed missing trailing newline in personal/repos.lst flagged by the pre-commit end-of-file-fixer baseline check
-- Fixed build_personal.py generator to always write a trailing newline to personal/repos.lst so the pre-commit end-of-file-fixer no longer needs to auto-correct it on every run
-- build_personal.py now writes personal/repos.lst sorted case-insensitively by repository URL, ignoring the .git suffix, so regenerating the list always produces a stable order
+- Fixed missing trailing newline in personal/repos.lst flagged by the end-of-file-fixer check
+- Fixed build_personal.py to always write a trailing newline to personal/repos.lst
+- build_personal.py writes personal/repos.lst in a stable case-insensitive URL order, ignoring .git
 
 ### Changed
 ### Deprecated

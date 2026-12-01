@@ -9,6 +9,7 @@ git@github.com:credfeto/credfeto-cache-proxy.git
 git@github.com:credfeto/credfeto-changelog-manager.git
 git@github.com:credfeto/credfeto-database-source-generator.git
 git@github.com:credfeto/credfeto-dev-package-cache.git
+git@github.com:credfeto/credfeto-dhcp.git
 git@github.com:credfeto/credfeto-dispatcher.git
 git@github.com:credfeto/credfeto-dns.git
 git@github.com:credfeto/credfeto-docker-http-healthcheck-client.git

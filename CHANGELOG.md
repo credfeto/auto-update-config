@@ -29,6 +29,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - build_personal.py writes personal/repos.lst in a stable case-insensitive URL order, ignoring .git
 
 ### Changed
+- Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests

@@ -16,6 +16,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Refactored Python scripts to use dependency injection and added pytest test suite
 - Split test classes one-per-file; documented convention in ai/local/python-tests.instructions.md
 - GitHubActionsTestLogger package to packages.json
+- Sync src/BannedSymbols.txt (C# banned API list) to .NET repos
 
 ### Fixed
 - Pass ALWAYS_COLLABORATORS secret to workflow so collaborator invites are actually sent
@@ -27,6 +28,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Fixed missing trailing newline in personal/repos.lst flagged by the end-of-file-fixer check
 - Fixed build_personal.py to always write a trailing newline to personal/repos.lst
 - build_personal.py writes personal/repos.lst in a stable case-insensitive URL order, ignoring .git
+- Removed duplicate cleanup keys from personal/templates.json
 
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list

@@ -27,6 +27,7 @@
     "files": {
       "Directory.Build.props": "C# Directory Build Properties",
       "FunFair.props": "Build Props",
+      "NativeAot.props": "Native AOT publishing properties",
       "UnitTests.props": "C# Unit test Build Properties",
       "packageicon.png": "Package Icon",
       "pre-release.rule-settings.json": "Code analysis - pre-release rule overrides",

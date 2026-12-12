@@ -38,6 +38,7 @@
     "global-json": true,
     "resharper-dotsettings": true,
     "files": {
+      "BannedSymbols.txt": "C# Banned API list",
       "Directory.Build.props": "C# Directory Build Properties",
       "NativeAot.props": "Native AOT publishing properties",
       "Packaging.props": "C# Packaging Build Properties",
@@ -80,8 +81,6 @@
       ".github/workflows/reformat-sql.yml": "Obsolete action",
       ".github/workflows/reformat-yaml.yml": "Obsolete action",
       ".github/workflows/todos.yml": "Obsolete action",
-      ".github/workflows/on_new_pr.yml": "Obsolete workflow",
-      ".github/workflows/greetings.yml": "Obsolete workflow",
       "src/CodeAnalysis.ruleset": "Obsolete C# Ruleset"
     }
   }

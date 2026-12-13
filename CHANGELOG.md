@@ -28,6 +28,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Fixed build_personal.py to always write a trailing newline to personal/repos.lst
 - build_personal.py writes personal/repos.lst in a stable case-insensitive URL order, ignoring .git
 - Set persist-credentials on checkout steps and fix zizmor findings
+- Corrected the checkout version comment in build_personal_repos workflow to the full version (#474)
 
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list

@@ -9,6 +9,7 @@ on:
       - build_personal.py
       - pyproject.toml
       - .github/workflows/build_personal_repos.yml
+      - .github/actions/commit/**
   workflow_dispatch:
   schedule:
     - cron: '32 * * * *'
@@ -42,11 +43,11 @@ jobs:
           cat README.md
 
       - name: "Commit and push if repos changed"
-        uses: stefanzweifel/git-auto-commit-action@4dc6a2eaa28d93d9006234eba20f1ae71db6dced # v7.3.0
+        uses: ./.github/actions/commit
         with:
-          commit_message: "Updated personal repos"
-          file_pattern: "personal/repos.lst"
-          commit_user_name: "fun-sqlfmt[bot]"
-          commit_user_email: "credfeto@users.noreply.github.com"
-          commit_author: "repos-bot[bot] <credfeto@users.noreply.github.com>"
-          skip_dirty_check: false
+          commit-message: "Updated personal repos"
+          file-pattern: "personal/repos.lst"
+          branch: main
+          user-name: "repos-bot[bot]"
+          user-email: "credfeto@users.noreply.github.com"
+          skip-dirty-check: "false"

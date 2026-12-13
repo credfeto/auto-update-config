@@ -13,9 +13,16 @@ on:
       - personal/templates.json
       - funfair/templates.json
       - .github/workflows/deploy-to-github-pages.yml
+
+permissions:
+  contents: read
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      # actions-gh-pages pushes the site to the gh-pages branch with GITHUB_TOKEN.
+      contents: write
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}
 
@@ -27,6 +34,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: "Remove gitignore"
         run: rm -f "$TARGET/.gitignore"

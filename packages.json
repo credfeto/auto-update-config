@@ -824,22 +824,6 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Content.Provider",
-                "type": "Content package provider",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Content.Package.Management",
-                "type": "Content package loading an",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "FunFair.Keccak",
                 "type": "Keccak hash",
                 "exact-match": true,
@@ -936,6 +920,22 @@
                 "packageId": "FunFair.Ethereum.Calls",
                 "type": "Ethereum Calls",
                 "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Content.Provider",
+                "type": "Content package provider",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Content.Package.Management",
+                "type": "Content package loading an",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []

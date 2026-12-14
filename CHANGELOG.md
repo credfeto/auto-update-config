@@ -17,6 +17,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Split test classes one-per-file; documented convention in ai/local/python-tests.instructions.md
 - GitHubActionsTestLogger package to packages.json
 - Sync src/BannedSymbols.txt (C# banned API list) to .NET repos
+- Track 21 more NuGet packages in packages.json, including SkiaSharp and FunFair.Ethereum.Calls
 
 ### Fixed
 - Pass ALWAYS_COLLABORATORS secret to workflow so collaborator invites are actually sent
@@ -31,14 +32,18 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Set persist-credentials on checkout steps and fix zizmor findings
 - Corrected the checkout version comment in build_personal_repos workflow to the full version (#474)
 - Removed duplicate cleanup keys from personal/templates.json
+- Removed duplicate Credfeto.Database entry, keeping the one with version bumps enabled
 
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
+- packages.json put in dependency order (FunFair per funfair/repos.lst) and the rule documented
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests
 - Removed the retired Credfeto.Random package from packages.json
+- Removed obsolete packages.lst, superseded by packages.json
+- Removed 70 packages no longer used by any live repo, including System.*, Polly and dead FunFair
 ### Deployment Changes
 
 <!--

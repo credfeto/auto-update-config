@@ -16,5 +16,5 @@ This is an index of local instructions that apply to just this project.
 <!-- Locally Maintained -->
 | File | Summary |
 | --- | --- |
-| [repo-structure.instructions.md](repo-structure.instructions.md) | Repository layout, `templates.json` schema, script purposes |
+| [repo-structure.instructions.md](repo-structure.instructions.md) | Repository layout, `templates.json` schema, `packages.json` schema and dependency order, script purposes |
 | [python.instructions.md](python.instructions.md) | Python conventions: one test class per file, naming, pylint disables |

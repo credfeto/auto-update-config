@@ -14,11 +14,12 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
-                "packageId": "Credfeto.Database",
-                "type": "Database interfaces",
-                "exact-match": false,
+                "packageId": "Credfeto.DotNet.Code.Analysis.Overrides",
+                "type": "Code analysis",
+                "exact-match": true,
                 "version-bump-package": false,
-                "prohibit-version-bump-when-referenced": false
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": []
         },
         {
                 "packageId": "Credfeto.Enumeration",
@@ -26,6 +27,14 @@
                 "exact-match": false,
                 "version-bump-package": false,
                 "prohibit-version-bump-when-referenced": false
+        },
+        {
+                "packageId": "Credfeto.Exceptions.SourceGenerator",
+                "type": "Code generator",
+                "exact-match": true,
+                "version-bump-package": false,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
         },
         {
                 "packageId": "Credfeto.Version.Information.Generator",
@@ -56,23 +65,9 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
-                "packageId": "Discord.Net.Analyzers",
-                "type": "Discord Analysers",
-                "exact-match": true,
-                "version-bump-package": false,
-                "prohibit-version-bump-when-referenced": true
-        },
-        {
                 "packageId": "Figgle",
                 "type": "Ascii art text",
                 "exact-match": false,
-                "version-bump-package": false,
-                "prohibit-version-bump-when-referenced": true
-        },
-        {
-                "packageId": "FunFair.CodeAnalysis",
-                "type": "Code analysis",
-                "exact-match": true,
                 "version-bump-package": false,
                 "prohibit-version-bump-when-referenced": true
         },
@@ -91,18 +86,19 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
+                "packageId": "Microsoft.CodeAnalysis.BannedApiAnalyzers",
+                "type": "Code analysis",
+                "exact-match": true,
+                "version-bump-package": false,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": []
+        },
+        {
                 "packageId": "Microsoft.CodeAnalysis.CSharp",
                 "type": "Code Analysis",
                 "exact-match": false,
                 "version-bump-package": false,
                 "prohibit-version-bump-when-referenced": false
-        },
-        {
-                "packageId": "Microsoft.Testing.Extensions.CodeCoverage",
-                "type": "Code Coverage",
-                "exact-match": true,
-                "version-bump-package": false,
-                "prohibit-version-bump-when-referenced": true
         },
         {
                 "packageId": "Microsoft.Sbom.Targets",
@@ -147,6 +143,14 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
+                "packageId": "PolySharp",
+                "type": "Code generator",
+                "exact-match": true,
+                "version-bump-package": false,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": []
+        },
+        {
                 "packageId": "Roslynator.Analyzers",
                 "type": "Code analysis",
                 "exact-match": true,
@@ -159,6 +163,14 @@
                 "exact-match": true,
                 "version-bump-package": false,
                 "prohibit-version-bump-when-referenced": true
+        },
+        {
+                "packageId": "SerilogAnalyzer",
+                "type": "Code analysis",
+                "exact-match": true,
+                "version-bump-package": false,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": []
         },
         {
                 "packageId": "SmartAnalyzers.CSharpExtensions.Annotations",
@@ -182,13 +194,6 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
-                "packageId": "ThisAssembly.AssemblyInfo",
-                "type": "Compiled assembly info as constants",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true
-        },
-        {
                 "packageId": "ToStringWithoutOverrideAnalyzer",
                 "type": "Code analysis",
                 "exact-match": true,
@@ -201,7 +206,7 @@
                 "exact-match": true,
                 "version-bump-package": false,
                 "prohibit-version-bump-when-referenced": true,
-                "notes": "xunit.analyzers needs to be before xunit"
+                "notes": "xunit.analyzers needs to be before xunit.v3"
         },
         {
                 "packageId": "xunit.runner.visualstudio",
@@ -210,16 +215,7 @@
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true,
                 "exclude": [],
-                "notes": "xunit.runner.visualstudio needs to be before xunit"
-        },
-        {
-                "packageId": "xunit",
-                "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": [],
-                "notes": "xunit needs to be before FunFair.Test.Common"
+                "notes": "xunit.runner.visualstudio needs to be before xunit.v3"
         },
         {
                 "packageId": "xunit.v3",
@@ -239,33 +235,32 @@
                 "exclude": []
         },
         {
-                "packageId": "AspNetCoreRateLimit",
-                "type": "ASP.NET Core API Rate Limiting",
+                "packageId": "Polly.Core",
+                "type": "Policy based retrying",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
-                "packageId": "AutoBogus.NSubstitute",
-                "type": "NSubstitute extensions for Bogus",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "AWSSDK",
-                "type": "AWS SDK",
+                "packageId": "Microsoft.Extensions",
+                "type": "Microsoft Extensions",
                 "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
-                "packageId": "BinaryToText",
-                "type": "Base 58 conversion",
+                "packageId": "Microsoft.Testing.Extensions.CodeCoverage",
+                "type": "Code Coverage",
                 "exact-match": true,
+                "version-bump-package": false,
+                "prohibit-version-bump-when-referenced": true
+        },
+        {
+                "packageId": "AWSSDK",
+                "type": "AWS SDK",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -287,11 +282,11 @@
                 "exclude": []
         },
         {
-                "packageId": "BenchmarkDotNet.Diagnostics.dotTrace",
-                "type": "Benchmarking dotTrace runner",
+                "packageId": "BouncyCastle.Cryptography",
+                "type": "Crypto",
                 "exact-match": true,
                 "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
+                "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
@@ -311,27 +306,12 @@
                 "exclude": []
         },
         {
-                "packageId": "CommandLineParser",
+                "packageId": "ConsoleAppFramework",
                 "type": "Command line parser",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
-        },
-        {
-                "packageId": "CountryData.Bogus",
-                "type": "Country data extension for Bogus",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "coverlet",
-                "type": "Code Coverage",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true
         },
         {
                 "packageId": "Cryptography.ECDSA.Secp256K1",
@@ -342,17 +322,9 @@
                 "exclude": []
         },
         {
-                "packageId": "Credfeto.ChangeLog",
-                "type": "Changelog parsing and maintenance",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Credfeto.Database",
-                "type": "Database support",
-                "exact-match": false,
+                "packageId": "System.Security.Cryptography.Pkcs",
+                "type": "Crypto",
+                "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -374,33 +346,9 @@
                 "exclude": []
         },
         {
-                "packageId": "Credfeto.Extensions.Configuration.Typed.Json",
-                "type": "Strongly typed and verified configuration",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "Credfeto.Extensions.Linq",
                 "type": "Linq extensions",
                 "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Credfeto.ImageLoader",
-                "type": "Image Loader",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Credfeto.Package",
-                "type": "DotNet package updates",
-                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -414,17 +362,25 @@
                 "exclude": []
         },
         {
-                "packageId": "Credfeto.Tsql.Formatter",
-                "type": "TSQL Formatting",
-                "exact-match": false,
+                "packageId": "Credfeto.SourceGeneration.Helpers",
+                "type": "Code generator",
+                "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
-                "packageId": "Dapper",
-                "type": "Database infrastructure",
+                "packageId": "editorconfig",
+                "type": ".editorconfig loader",
                 "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "Credfeto.Tsql.Formatter",
+                "type": "TSQL Formatting",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -445,22 +401,6 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
-                "packageId": "editorconfig",
-                "type": ".editorconfig loader",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-
-        {
-                "packageId": "Evo.Keccak",
-                "type": "Keccak",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true
-        },
-        {
                 "packageId": "FluentValidation",
                 "type": "Validation",
                 "exact-match": false,
@@ -469,378 +409,16 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Authentication",
-                "type": "Authentication",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Balance.Bot.Client",
-                "type": "House account balance monitoring",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.BuildCheck",
-                "type": "DotNet build checker",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.BuildVersion",
-                "type": "DotNet build versioning",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Common",
-                "type": "Common",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Content.Provider",
-                "type": "Content package provider",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Content.Package.Management",
-                "type": "Content package loading an",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Proxy.Client",
-                "type": "Ethereum Proxy Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Balance.Client",
-                "type": "Ethereum Balance Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Gas.Client",
-                "type": "Ethereum Gas Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Shared.Networks",
-                "type": "Ethereum Networks",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.TokenTransfer.Client",
-                "type": "Ethereum Token Transfer Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Faucet",
-                "type": "Ethereum Faucet",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Payouts",
-                "type": "Ethereum Payouts",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts",
-                "type": "Ethereum Contracts",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Abi",
-                "type": "Ethereum Abi",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts.Erc20",
-                "type": "Ethereum ERC20 Contracts",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts.Erc721",
-                "type": "Ethereum ERC721 Contracts",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts.MultiCall",
-                "type": "Ethereum Multi-Call optimizations",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Balances",
-                "type": "Ethereum Balance Monitoring",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.GasPrices",
-                "type": "Ethereum Gas Prices",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Events",
-                "type": "Ethereum Event Processing",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Tokens",
-                "type": "Ethereum Token Information",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Transactions",
-                "type": "Ethereum Transaction Processing",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Wallet",
-                "type": "Ethereum Wallet",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum",
-                "type": "Ethereum",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": [
-                        {
-                                "packageId": "FunFair.Ethereum.Shared.Networks",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Proxy.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Balance.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Gas.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.TokenTransfer.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Faucet",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Payouts",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Abi",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Calls",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Contracts",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.GasPrices",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Tokens",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Events",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Transactions",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Wallet",
-                                "exact-match": false
-                        }
-                ]
-        },
-        {
-                "packageId": "FunFair.Keccak",
-                "type": "Keccak hash",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Random",
-                "type": "Random Number support",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.RateLimit",
-                "type": "ASP.NET Core API Rate Limiting",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.ServerMonitoring",
-                "type": "Server monitoring",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Client",
-                "type": "Client package",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Geo.Logic",
-                "type": "Geo IP Rules",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Server.Ethereum.Accounts",
-                "type": "Ethereum Server accounts",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.SinglePayout",
-                "type": "Single Payment",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.SignalR",
-                "type": "SignalR Helpers",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Swagger",
-                "type": "Swagger",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Test",
-                "type": "Test Infrastructure",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": [
-                  {
-                    "packageId": "FunFair.Test.Source.Generator",
-                    "exact-match": true
-                  }
-                  ]
-        },
-        {
-                "packageId": "FunFair.Test.Source.Generator",
-                "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": []
-        },
-        {
                 "packageId": "GitHubActionsTestLogger",
                 "type": "Test Infrastructure",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "GraphQL-Parser",
+                "type": "GraphQL parser",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
@@ -871,14 +449,6 @@
                 "exclude": []
         },
         {
-                "packageId": "Jetbrains.Annotations",
-                "type": "Resharper Code Annotations",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": []
-        },
-        {
                 "packageId": "Keccak256",
                 "type": "Keccak",
                 "exact-match": true,
@@ -894,33 +464,9 @@
                 "exclude": []
         },
         {
-                "packageId": "LibSassHost",
-                "type": "SASS Compiler",
+                "packageId": "Credfeto.ChangeLog",
+                "type": "Changelog parsing and maintenance",
                 "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Magick.NET-Q16-AnyCPU",
-                "type": "Image processing",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "MaxMind.GeoIP2",
-                "type": "IP: Country Lookup",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "MaxMind.MinFraud",
-                "type": "IP: Fraud detection",
-                "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -934,36 +480,6 @@
                 "exclude": []
         },
         {
-                "packageId": "MediatR",
-                "type": "Simple, unambitious mediator",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Meziantou.Extensions.Logging.Xunit",
-                "type": "Testing logging helper",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false
-        },
-        {
-                "packageId": "Meziantou.Framework.InlineSnapshotTesting",
-                "type": "Snapshot testing",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false
-        },
-        {
-                "packageId": "Meziantou.Xunit.ParallelTestFramework",
-                "type": "Parallel test execution",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "Microsoft.ApplicationInsights.AspNetCore",
                 "type": "Microsoft Application Insights",
                 "exact-match": true,
@@ -972,8 +488,8 @@
                 "exclude": []
         },
         {
-                "packageId": "Microsoft.AspNetCore.SignalR.StackExchangeRedis",
-                "type": "Redis backplane for SignalR",
+                "packageId": "Microsoft.AspNetCore.TestHost",
+                "type": "Test Infrastructure",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
@@ -988,9 +504,25 @@
                 "exclude": []
         },
         {
-                "packageId": "Microsoft.Extensions",
-                "type": "Microsoft Extensions",
-                "exact-match": false,
+                "packageId": "DbUp-SqlServer",
+                "type": "Database migrations",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "Microsoft.AspNetCore.Mvc.Testing",
+                "type": "Test Infrastructure",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "Microsoft.AspNetCore.OpenApi",
+                "type": "OpenAPI",
+                "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -1012,25 +544,17 @@
                 "exclude": []
         },
         {
-                "packageId": "Microsoft.SqlServer.TransactSql.ScriptDom,",
-                "type": "Microsoft SQL Server Script DomExtensions",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Microsoft.VisualStudio.Threading",
-                "type": "Threading helpers",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "Microsoft.Toolkit.HighPerformance",
                 "type": "High performance toolkit",
                 "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "ModelContextProtocol",
+                "type": "Model Context Protocol",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -1049,29 +573,6 @@
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true,
-                "exclude": []
-        },
-        {
-                "packageId": "Nethereum",
-                "type": "Ethereum Apis",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false
-        },
-        {
-                "packageId": "Newtonsoft.Json",
-                "type": "JSON Converter",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Nito.AsyncEx.Coordination",
-                "type": "Async extensions",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
@@ -1099,6 +600,14 @@
                 "exclude": []
         },
         {
+                "packageId": "AutoBogus.NSubstitute",
+                "type": "NSubstitute extensions for Bogus",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "NuGet",
                 "type": "Versioning policy",
                 "exact-match": false,
@@ -1107,20 +616,30 @@
                 "exclude": []
         },
         {
-                "packageId": "NWebsec.AspNetCore.Middleware",
-                "type": "NWebSec middleware",
+                "packageId": "Credfeto.Package",
+                "type": "DotNet package updates",
                 "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
-                "packageId": "Octopus.Client",
-                "type": "Octopus",
-                "exact-match": true,
+                "packageId": "HarfBuzzSharp",
+                "type": "Graphing",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
-                "exclude": []
+                "exclude": [],
+                "notes": "Prefix covers the managed library and its native assets so they update together; must be before SkiaSharp and OxyPlot (OxyPlot.SkiaSharp), which depend on it"
+        },
+        {
+                "packageId": "SkiaSharp",
+                "type": "Graphing",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": [],
+                "notes": "Prefix covers the managed library and its native assets so they update together; must be after HarfBuzzSharp (SkiaSharp.HarfBuzz depends on it) and before OxyPlot (OxyPlot.SkiaSharp), which depends on it"
         },
         {
                 "packageId": "OxyPlot",
@@ -1131,56 +650,16 @@
                 "exclude": []
         },
         {
-                "packageId": "Polly",
-                "type": "Policy based retrying",
-                "exact-match": true,
+                "packageId": "Credfeto.Database",
+                "type": "Database support",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
-                "packageId": "Portable.BouncyCastle",
-                "type": "Crypto",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "QRCoder",
-                "type": "QR Code generation",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "ScottPlot",
-                "type": "Graphing",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Secp256k1.Native",
-                "type": "Bitcoin/Ethereum crypto",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Sendgrid",
-                "type": "Email service",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Serilog.Enrichers.AssemblyName",
-                "type": "Serilog assembly name enricher",
+                "packageId": "Serilog",
+                "type": "Serilog logging",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
@@ -1197,14 +676,6 @@
         {
                 "packageId": "Serilog.Enrichers.Environment",
                 "type": "Serilog environment enricher",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Serilog.Exceptions",
-                "type": "Serilog exceptions enricher",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
@@ -1259,43 +730,11 @@
                 "exclude": []
         },
         {
-                "packageId": "Serilog.Sinks.Loggly",
-                "type": "Serilog logging loggly sink",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": []
-        },
-        {
-                "packageId": "Serilog.Sinks.Xunit",
-                "type": "Serilog logging xunit sink",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": []
-        },
-        {
-                "packageId": "Serilog",
-                "type": "Serilog logging",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "SHA3",
                 "type": "Keccak",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true
-        },
-        {
-                "packageId": "SixLabors.ImageSharp",
-                "type": "Image Processing",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
         },
         {
                 "packageId": "StronglyTypedId",
@@ -1306,32 +745,8 @@
                 "exclude": []
         },
         {
-                "packageId": "Swashbuckle",
-                "type": "Swagger",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "System.Data.SqlClient",
-                "type": "SQL Server database client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "System.IO",
-                "type": "IO",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "System.IdentityModel.Tokens.Jwt",
-                "type": "Test Infrastructure",
+                "packageId": "System.CommandLine",
+                "type": "Command line parser",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
@@ -1354,35 +769,11 @@
                 "exclude": []
         },
         {
-                "packageId": "System.Runtime",
-                "type": "Runtime",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "System.Threading.Tasks",
-                "type": "Async Tasks",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "System.Text",
-                "type": "Text",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "TeamCity.VSTest.TestAdapter",
-                "type": "Test Infrastructure",
+                "packageId": "Tomlyn",
+                "type": "TOML parser",
                 "exact-match": true,
                 "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
+                "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {
@@ -1397,6 +788,183 @@
                 "packageId": "UAParser",
                 "type": "User Agent Parser",
                 "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Test",
+                "type": "Test Infrastructure",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": [
+                        {
+                                "packageId": "FunFair.Test.Source.Generator",
+                                "exact-match": true
+                        }
+                ]
+        },
+        {
+                "packageId": "FunFair.Test.Source.Generator",
+                "type": "Test Infrastructure",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.CodeAnalysis",
+                "type": "Code analysis",
+                "exact-match": true,
+                "version-bump-package": false,
+                "prohibit-version-bump-when-referenced": true
+        },
+        {
+                "packageId": "FunFair.BuildCheck",
+                "type": "DotNet build checker",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.BuildVersion",
+                "type": "DotNet build versioning",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Common",
+                "type": "Common",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Keccak",
+                "type": "Keccak hash",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Random",
+                "type": "Random Number support",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum",
+                "type": "Ethereum",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": [
+                        {
+                                "packageId": "FunFair.Ethereum.Shared.Networks",
+                                "exact-match": true
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Abi",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Calls",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Contracts",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Wallet",
+                                "exact-match": false
+                        }
+                ]
+        },
+        {
+                "packageId": "FunFair.Ethereum.Shared.Networks",
+                "type": "Ethereum Networks",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Contracts",
+                "type": "Ethereum Contracts",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Abi",
+                "type": "Ethereum Abi",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Contracts.Erc20",
+                "type": "Ethereum ERC20 Contracts",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Contracts.MultiCall",
+                "type": "Ethereum Multi-Call optimizations",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Wallet",
+                "type": "Ethereum Wallet",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Calls",
+                "type": "Ethereum Calls",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Content.Provider",
+                "type": "Content package provider",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Content.Package.Management",
+                "type": "Content package loading and management",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Client",
+                "type": "Client package",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []

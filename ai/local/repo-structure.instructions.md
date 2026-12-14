@@ -54,26 +54,28 @@ These are the primary files to edit. Both follow the same schema but cover diffe
 
 Registry of NuGet packages that the auto-update system tracks. When a new dependency needs to be tracked (or a tracked package is to be removed), this is the file to edit.
 
+The update tool applies updates in file order, so each package must come after every tracked package it depends on; this avoids conflicting updates. FunFair packages follow the order of `funfair/repos.lst`. The file is not alphabetical; never re-sort it or move existing entries to tidy the order.
+
 #### Schema
 
 | Field | Type | Purpose |
 | --- | --- | --- |
-| `packageId` | string | NuGet package ID — the name as it appears in `.csproj` `<PackageReference>` |
+| `packageId` | string | NuGet package ID: the name as it appears in `.csproj` `<PackageReference>` |
 | `type` | string | Human-readable category (e.g. `"Code analysis"`, `"Test Infrastructure"`, `"Unit test framework"`) |
 | `exact-match` | bool | `true` = only match this exact ID; `false` = also match any package whose ID starts with this value (prefix match) |
 | `version-bump-package` | bool | `true` = when this package's version changes, raise a PR to update it |
 | `prohibit-version-bump-when-referenced` | bool | `true` = don't cascade a version bump to packages that reference this one |
 | `exclude` | array | Sub-packages excluded from prefix matching (only meaningful when `exact-match` is `false`). Each element has `packageId` and `exact-match`. Usually `[]`. |
-| `notes` | string | Ordering constraint for the update tool (e.g. `"xunit needs to be before FunFair.Test.Common"`). Rare — omit unless required. |
+| `notes` | string | Ordering constraint for the update tool (e.g. `"xunit.analyzers needs to be before xunit.v3"`). Rare; omit unless required. |
 
 #### Adding a new package
 
-1. Find the correct alphabetical position by `packageId` (case-insensitive).
-2. Add the entry with all required fields (`packageId`, `type`, `exact-match`, `version-bump-package`, `prohibit-version-bump-when-referenced`). Include `"exclude": []` when omitting it would be ambiguous; omit `notes` unless there is a real ordering constraint.
-3. For analyser-only packages that must not trigger cascading bumps, set `version-bump-package: false` and `prohibit-version-bump-when-referenced: true`.
-4. For pure runtime / infrastructure packages that should be kept up to date, set `version-bump-package: true` and `prohibit-version-bump-when-referenced: false`.
-5. Commit on a dedicated branch (e.g. `chore/add-<packageid-lowercase>`) — do not bundle with unrelated changes.
+- **P1.** Insert the entry where the dependency-order rule above puts it, checking the new package's dependencies (for example on its nuget.org page). If an existing prefix entry (`exact-match: false`) also matches the new `packageId`, add the new package to that entry's `exclude` so it is not matched twice.
+- **P2.** Add the entry with all required fields (`packageId`, `type`, `exact-match`, `version-bump-package`, `prohibit-version-bump-when-referenced`). Include `"exclude": []` when omitting it would be ambiguous; omit `notes` unless there is a real ordering constraint.
+- **P3.** For analyser-only packages that must not trigger cascading bumps, set `version-bump-package: false` and `prohibit-version-bump-when-referenced: true`.
+- **P4.** For pure runtime / infrastructure packages that should be kept up to date, set `version-bump-package: true` and `prohibit-version-bump-when-referenced: false`.
+- **P5.** Commit on a dedicated branch (e.g. `chore/add-<packageid-lowercase>`); do not bundle with unrelated changes.
 
 ## Root Config Files
 
-The root-level config files (`.editorconfig`, `.globalconfig`, `.csharpierrc`, `.gitignore`, `.gitattributes`, `.sqlfluff`, `.tsqllintrc`, `.gitleaks.toml`) are the **source of truth** — they are the files that get synchronised out to managed repos via `general.files`.
+The root-level config files (`.editorconfig`, `.globalconfig`, `.csharpierrc`, `.gitignore`, `.gitattributes`, `.sqlfluff`, `.tsqllintrc`, `.gitleaks.toml`) are the **source of truth**: they are the files that get synchronised out to managed repos via `general.files`.

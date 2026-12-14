@@ -1244,6 +1244,24 @@
                 "exclude": []
         },
         {
+                "packageId": "HarfBuzzSharp",
+                "type": "Graphing",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": [],
+                "notes": "Prefix covers the managed library and its native assets so they update together; must be before SkiaSharp, OxyPlot (OxyPlot.SkiaSharp) and ScottPlot, which depend on it"
+        },
+        {
+                "packageId": "SkiaSharp",
+                "type": "Graphing",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": [],
+                "notes": "Prefix covers the managed library and its native assets so they update together; must be after HarfBuzzSharp (SkiaSharp.HarfBuzz depends on it) and before OxyPlot (OxyPlot.SkiaSharp) and ScottPlot, which depend on it"
+        },
+        {
                 "packageId": "OxyPlot",
                 "type": "Graphing",
                 "exact-match": false,
@@ -1274,24 +1292,6 @@
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
-        },
-        {
-                "packageId": "HarfBuzzSharp",
-                "type": "Graphing",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": [],
-                "notes": "Prefix covers the managed library and its native assets so they update together; must be before SkiaSharp and ScottPlot, which depend on it"
-        },
-        {
-                "packageId": "SkiaSharp",
-                "type": "Graphing",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": [],
-                "notes": "Prefix covers the managed library and its native assets so they update together; must be after HarfBuzzSharp (SkiaSharp.HarfBuzz depends on it) and before ScottPlot"
         },
         {
                 "packageId": "ScottPlot",

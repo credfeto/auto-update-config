@@ -17,7 +17,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Split test classes one-per-file; documented convention in ai/local/python-tests.instructions.md
 - GitHubActionsTestLogger package to packages.json
 - Sync src/BannedSymbols.txt (C# banned API list) to .NET repos
-- Track 20 more NuGet packages from FunFair and personal .NET repos in packages.json
+- Track 20 more NuGet packages in packages.json, including SkiaSharp and HarfBuzzSharp
 
 ### Fixed
 - Pass ALWAYS_COLLABORATORS secret to workflow so collaborator invites are actually sent
@@ -33,12 +33,12 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Corrected the checkout version comment in build_personal_repos workflow to the full version (#474)
 - Removed duplicate cleanup keys from personal/templates.json
 - Fixed stray comma in Microsoft.SqlServer.TransactSql.ScriptDom packageId so it matches
-- Removed duplicate Credfeto.Database entry from packages.json
+- Removed duplicate Credfeto.Database entry, keeping the one with version bumps enabled
 
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
-- packages.json is ordered by dependency (dependencies first), documented and applied to new entries
+- packages.json ordered by dependency (deps first), documented, applied to new and moved entries
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests

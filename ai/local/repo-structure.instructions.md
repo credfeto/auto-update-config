@@ -60,13 +60,13 @@ The update tool applies updates in file order, so each package must come after e
 
 | Field | Type | Purpose |
 | --- | --- | --- |
-| `packageId` | string | NuGet package ID — the name as it appears in `.csproj` `<PackageReference>` |
+| `packageId` | string | NuGet package ID: the name as it appears in `.csproj` `<PackageReference>` |
 | `type` | string | Human-readable category (e.g. `"Code analysis"`, `"Test Infrastructure"`, `"Unit test framework"`) |
 | `exact-match` | bool | `true` = only match this exact ID; `false` = also match any package whose ID starts with this value (prefix match) |
 | `version-bump-package` | bool | `true` = when this package's version changes, raise a PR to update it |
 | `prohibit-version-bump-when-referenced` | bool | `true` = don't cascade a version bump to packages that reference this one |
 | `exclude` | array | Sub-packages excluded from prefix matching (only meaningful when `exact-match` is `false`). Each element has `packageId` and `exact-match`. Usually `[]`. |
-| `notes` | string | Ordering constraint for the update tool (e.g. `"xunit needs to be before FunFair.Test.Common"`). Rare — omit unless required. |
+| `notes` | string | Ordering constraint for the update tool (e.g. `"xunit needs to be before FunFair.Test.Common"`). Rare; omit unless required. |
 
 #### Adding a new package
 
@@ -78,4 +78,4 @@ The update tool applies updates in file order, so each package must come after e
 
 ## Root Config Files
 
-The root-level config files (`.editorconfig`, `.globalconfig`, `.csharpierrc`, `.gitignore`, `.gitattributes`, `.sqlfluff`, `.tsqllintrc`, `.gitleaks.toml`) are the **source of truth** — they are the files that get synchronised out to managed repos via `general.files`.
+The root-level config files (`.editorconfig`, `.globalconfig`, `.csharpierrc`, `.gitignore`, `.gitattributes`, `.sqlfluff`, `.tsqllintrc`, `.gitleaks.toml`) are the **source of truth**: they are the files that get synchronised out to managed repos via `general.files`.

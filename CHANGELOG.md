@@ -37,14 +37,13 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
-- packages.json ordered by dependency (deps first), documented, and existing order violations fixed
+- packages.json put in dependency order (FunFair per funfair/repos.lst) and the rule documented
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests
 - Removed the retired Credfeto.Random package from packages.json
 - Removed obsolete packages.lst, superseded by packages.json
-- Removed unused System.IO, System.Text, System.Runtime and System.Threading.Tasks prefixes
-- Removed 66 packages no longer used by any live repo, including Polly and dead FunFair ones
+- Removed 70 packages no longer used by any live repo, including System.*, Polly and dead FunFair
 ### Deployment Changes
 
 <!--

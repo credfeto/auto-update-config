@@ -799,11 +799,11 @@
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true,
                 "exclude": [
-                  {
-                    "packageId": "FunFair.Test.Source.Generator",
-                    "exact-match": true
-                  }
-                  ]
+                        {
+                                "packageId": "FunFair.Test.Source.Generator",
+                                "exact-match": true
+                        }
+                ]
         },
         {
                 "packageId": "FunFair.Test.Source.Generator",

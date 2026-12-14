@@ -32,19 +32,19 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Set persist-credentials on checkout steps and fix zizmor findings
 - Corrected the checkout version comment in build_personal_repos workflow to the full version (#474)
 - Removed duplicate cleanup keys from personal/templates.json
-- Fixed stray comma in Microsoft.SqlServer.TransactSql.ScriptDom packageId so it matches
 - Removed duplicate Credfeto.Database entry, keeping the one with version bumps enabled
 
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
-- packages.json ordered by dependency (deps first), documented, applied to new and moved entries
+- packages.json ordered by dependency (deps first), documented, and existing order violations fixed
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests
 - Removed the retired Credfeto.Random package from packages.json
 - Removed obsolete packages.lst, superseded by packages.json
 - Removed unused System.IO, System.Text, System.Runtime and System.Threading.Tasks prefixes
+- Removed 66 packages no longer used by any live repo, including Polly and dead FunFair ones
 ### Deployment Changes
 
 <!--

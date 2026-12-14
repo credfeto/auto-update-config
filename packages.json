@@ -800,6 +800,27 @@
                 "exclude": []
         },
         {
+                "packageId": "FunFair.Test",
+                "type": "Test Infrastructure",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": [
+                  {
+                    "packageId": "FunFair.Test.Source.Generator",
+                    "exact-match": true
+                  }
+                  ]
+        },
+        {
+                "packageId": "FunFair.Test.Source.Generator",
+                "type": "Test Infrastructure",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": []
+        },
+        {
                 "packageId": "FunFair.BuildCheck",
                 "type": "DotNet build checker",
                 "exact-match": false,
@@ -946,27 +967,6 @@
                 "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Test",
-                "type": "Test Infrastructure",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": [
-                  {
-                    "packageId": "FunFair.Test.Source.Generator",
-                    "exact-match": true
-                  }
-                  ]
-        },
-        {
-                "packageId": "FunFair.Test.Source.Generator",
-                "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
                 "exclude": []
         },
         {

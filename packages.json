@@ -840,6 +840,51 @@
                 "exclude": []
         },
         {
+                "packageId": "FunFair.Keccak",
+                "type": "Keccak hash",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Random",
+                "type": "Random Number support",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum",
+                "type": "Ethereum",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": [
+                        {
+                                "packageId": "FunFair.Ethereum.Shared.Networks",
+                                "exact-match": true
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Abi",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Calls",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Contracts",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Wallet",
+                                "exact-match": false
+                        }
+                ]
+        },
+        {
                 "packageId": "FunFair.Ethereum.Shared.Networks",
                 "type": "Ethereum Networks",
                 "exact-match": true,
@@ -888,53 +933,8 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Ethereum",
-                "type": "Ethereum",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": [
-                        {
-                                "packageId": "FunFair.Ethereum.Shared.Networks",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Abi",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Calls",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Contracts",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Wallet",
-                                "exact-match": false
-                        }
-                ]
-        },
-        {
                 "packageId": "FunFair.Ethereum.Calls",
                 "type": "Ethereum Calls",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Keccak",
-                "type": "Keccak hash",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Random",
-                "type": "Random Number support",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

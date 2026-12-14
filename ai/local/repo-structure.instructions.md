@@ -70,11 +70,11 @@ The order of entries is deliberate: the update tool applies updates in file orde
 
 #### Adding a new package
 
-1. Find the position by dependency order: check the new package's dependencies (for example on its nuget.org page), then insert it after the last tracked package it depends on and before any tracked package that depends on it. Never move or re-sort existing entries to tidy the order, because their positions encode the dependency order.
-2. Add the entry with all required fields (`packageId`, `type`, `exact-match`, `version-bump-package`, `prohibit-version-bump-when-referenced`). Include `"exclude": []` when omitting it would be ambiguous; omit `notes` unless there is a real ordering constraint.
-3. For analyser-only packages that must not trigger cascading bumps, set `version-bump-package: false` and `prohibit-version-bump-when-referenced: true`.
-4. For pure runtime / infrastructure packages that should be kept up to date, set `version-bump-package: true` and `prohibit-version-bump-when-referenced: false`.
-5. Commit on a dedicated branch (e.g. `chore/add-<packageid-lowercase>`) — do not bundle with unrelated changes.
+- **P1.** Find the position by dependency order: check the new package's dependencies (for example on its nuget.org page), then insert it after the last tracked package it depends on and before any tracked package that depends on it. Never move or re-sort existing entries to tidy the order, because their positions encode the dependency order.
+- **P2.** Add the entry with all required fields (`packageId`, `type`, `exact-match`, `version-bump-package`, `prohibit-version-bump-when-referenced`). Include `"exclude": []` when omitting it would be ambiguous; omit `notes` unless there is a real ordering constraint.
+- **P3.** For analyser-only packages that must not trigger cascading bumps, set `version-bump-package: false` and `prohibit-version-bump-when-referenced: true`.
+- **P4.** For pure runtime / infrastructure packages that should be kept up to date, set `version-bump-package: true` and `prohibit-version-bump-when-referenced: false`.
+- **P5.** Commit on a dedicated branch (e.g. `chore/add-<packageid-lowercase>`) — do not bundle with unrelated changes.
 
 ## Root Config Files
 

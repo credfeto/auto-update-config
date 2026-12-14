@@ -1251,7 +1251,7 @@
                 "exclude": []
         },
         {
-                "packageId": "Polly",
+                "packageId": "Polly.Core",
                 "type": "Policy based retrying",
                 "exact-match": true,
                 "version-bump-package": true,
@@ -1259,7 +1259,7 @@
                 "exclude": []
         },
         {
-                "packageId": "Polly.Core",
+                "packageId": "Polly",
                 "type": "Policy based retrying",
                 "exact-match": true,
                 "version-bump-package": true,

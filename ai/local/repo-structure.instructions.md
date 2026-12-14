@@ -54,7 +54,7 @@ These are the primary files to edit. Both follow the same schema but cover diffe
 
 Registry of NuGet packages that the auto-update system tracks. When a new dependency needs to be tracked (or a tracked package is to be removed), this is the file to edit.
 
-The update tool applies updates in file order, so each package must come after every tracked package it depends on; this avoids conflicting updates. The file is not alphabetical; never re-sort it or move existing entries to tidy the order.
+The update tool applies updates in file order, so each package must come after every tracked package it depends on; this avoids conflicting updates. FunFair packages follow the order of `funfair/repos.lst`. The file is not alphabetical; never re-sort it or move existing entries to tidy the order.
 
 #### Schema
 

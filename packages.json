@@ -487,14 +487,6 @@
                 "exclude": []
         },
         {
-                "packageId": "DbUp-SqlServer",
-                "type": "Database migrations",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "Discord.Net",
                 "type": "Discord",
                 "exact-match": true,
@@ -1095,6 +1087,14 @@
         {
                 "packageId": "Microsoft.Data.SqlClient",
                 "type": "SQL Server database client",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "DbUp-SqlServer",
+                "type": "Database migrations",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

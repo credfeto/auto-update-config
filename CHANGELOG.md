@@ -17,7 +17,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Split test classes one-per-file; documented convention in ai/local/python-tests.instructions.md
 - GitHubActionsTestLogger package to packages.json
 - Sync src/BannedSymbols.txt (C# banned API list) to .NET repos
-- Track 20 more NuGet packages in packages.json, including SkiaSharp and HarfBuzzSharp
+- Track 21 more NuGet packages in packages.json, including SkiaSharp and FunFair.Ethereum.Calls
 
 ### Fixed
 - Pass ALWAYS_COLLABORATORS secret to workflow so collaborator invites are actually sent

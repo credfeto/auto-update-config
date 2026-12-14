@@ -54,7 +54,7 @@ These are the primary files to edit. Both follow the same schema but cover diffe
 
 Registry of NuGet packages that the auto-update system tracks. When a new dependency needs to be tracked (or a tracked package is to be removed), this is the file to edit.
 
-The order of entries is deliberate: the update tool applies updates in file order, so dependencies come first and a package that depends on other tracked packages comes later than all of them. That way each package is updated after the packages it depends on, which avoids conflicting updates. The file is not alphabetical; never re-sort it.
+The order of entries is deliberate: the update tool applies updates in file order, so dependencies come first and a package that depends on other tracked packages comes later than all of them. That way each package is updated after the packages it depends on, which avoids conflicting updates. The file is not alphabetical; never re-sort it or move existing entries to tidy the order.
 
 #### Schema
 
@@ -70,7 +70,7 @@ The order of entries is deliberate: the update tool applies updates in file orde
 
 #### Adding a new package
 
-- **P1.** Find the position by dependency order: check the new package's dependencies (for example on its nuget.org page), then insert it after the last tracked package it depends on and before any tracked package that depends on it. Never move or re-sort existing entries to tidy the order, because their positions encode the dependency order.
+- **P1.** Find the position by dependency order: check the new package's dependencies (for example on its nuget.org page), then insert it after the last tracked package it depends on and before any tracked package that depends on it.
 - **P2.** Add the entry with all required fields (`packageId`, `type`, `exact-match`, `version-bump-package`, `prohibit-version-bump-when-referenced`). Include `"exclude": []` when omitting it would be ambiguous; omit `notes` unless there is a real ordering constraint.
 - **P3.** For analyser-only packages that must not trigger cascading bumps, set `version-bump-package: false` and `prohibit-version-bump-when-referenced: true`.
 - **P4.** For pure runtime / infrastructure packages that should be kept up to date, set `version-bump-package: true` and `prohibit-version-bump-when-referenced: false`.

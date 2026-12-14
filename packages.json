@@ -955,7 +955,7 @@
         },
         {
                 "packageId": "FunFair.Content.Package.Management",
-                "type": "Content package loading an",
+                "type": "Content package loading and management",
                 "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

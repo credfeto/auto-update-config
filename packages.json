@@ -220,7 +220,7 @@
                 "exact-match": true,
                 "version-bump-package": false,
                 "prohibit-version-bump-when-referenced": true,
-                "notes": "xunit.analyzers needs to be before xunit"
+                "notes": "xunit.analyzers needs to be before xunit.v3"
         },
         {
                 "packageId": "xunit.runner.visualstudio",
@@ -229,16 +229,7 @@
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true,
                 "exclude": [],
-                "notes": "xunit.runner.visualstudio needs to be before xunit"
-        },
-        {
-                "packageId": "xunit",
-                "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": [],
-                "notes": "xunit needs to be before FunFair.Test.Common"
+                "notes": "xunit.runner.visualstudio needs to be before xunit.v3"
         },
         {
                 "packageId": "xunit.v3",
@@ -570,14 +561,6 @@
         {
                 "packageId": "Microsoft.NET.Test.Sdk",
                 "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Microsoft.VisualStudio.Threading",
-                "type": "Threading helpers",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

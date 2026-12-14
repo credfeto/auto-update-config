@@ -70,7 +70,7 @@ The update tool applies updates in file order, so each package must come after e
 
 #### Adding a new package
 
-- **P1.** Find the position by dependency order: check the new package's dependencies (for example on its nuget.org page), then insert it after the last tracked package it depends on and before any tracked package that depends on it.
+- **P1.** Insert the entry where the dependency-order rule above puts it, checking the new package's dependencies (for example on its nuget.org page). If an existing prefix entry (`exact-match: false`) also matches the new `packageId`, add the new package to that entry's `exclude` so it is not matched twice.
 - **P2.** Add the entry with all required fields (`packageId`, `type`, `exact-match`, `version-bump-package`, `prohibit-version-bump-when-referenced`). Include `"exclude": []` when omitting it would be ambiguous; omit `notes` unless there is a real ordering constraint.
 - **P3.** For analyser-only packages that must not trigger cascading bumps, set `version-bump-package: false` and `prohibit-version-bump-when-referenced: true`.
 - **P4.** For pure runtime / infrastructure packages that should be kept up to date, set `version-bump-package: true` and `prohibit-version-bump-when-referenced: false`.

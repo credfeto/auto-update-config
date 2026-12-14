@@ -542,22 +542,6 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Authentication",
-                "type": "Authentication",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Balance.Bot.Client",
-                "type": "House account balance monitoring",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "FunFair.BuildCheck",
                 "type": "DotNet build checker",
                 "exact-match": false,
@@ -598,30 +582,6 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Ethereum.Proxy.Client",
-                "type": "Ethereum Proxy Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Balance.Client",
-                "type": "Ethereum Balance Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Gas.Client",
-                "type": "Ethereum Gas Client",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "FunFair.Ethereum.Shared.Networks",
                 "type": "Ethereum Networks",
                 "exact-match": true,
@@ -633,22 +593,6 @@
                 "packageId": "FunFair.Ethereum.TokenTransfer.Client",
                 "type": "Ethereum Token Transfer Client",
                 "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Faucet",
-                "type": "Ethereum Faucet",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Payouts",
-                "type": "Ethereum Payouts",
-                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []
@@ -672,14 +616,6 @@
         {
                 "packageId": "FunFair.Ethereum.Contracts.Erc20",
                 "type": "Ethereum ERC20 Contracts",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts.Erc721",
-                "type": "Ethereum ERC721 Contracts",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
@@ -726,14 +662,6 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Ethereum.Transactions",
-                "type": "Ethereum Transaction Processing",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "FunFair.Ethereum.Wallet",
                 "type": "Ethereum Wallet",
                 "exact-match": false,
@@ -753,27 +681,7 @@
                                 "exact-match": true
                         },
                         {
-                                "packageId": "FunFair.Ethereum.Proxy.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Balance.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Gas.Client",
-                                "exact-match": true
-                        },
-                        {
                                 "packageId": "FunFair.Ethereum.TokenTransfer.Client",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Faucet",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Payouts",
                                 "exact-match": true
                         },
                         {
@@ -801,10 +709,6 @@
                                 "exact-match": false
                         },
                         {
-                                "packageId": "FunFair.Ethereum.Transactions",
-                                "exact-match": false
-                        },
-                        {
                                 "packageId": "FunFair.Ethereum.Wallet",
                                 "exact-match": false
                         }
@@ -827,22 +731,6 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.RateLimit",
-                "type": "ASP.NET Core API Rate Limiting",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.ServerMonitoring",
-                "type": "Server monitoring",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "FunFair.Client",
                 "type": "Client package",
                 "exact-match": false,
@@ -851,40 +739,8 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.Geo.Logic",
-                "type": "Geo IP Rules",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "FunFair.Server.Ethereum.Accounts",
                 "type": "Ethereum Server accounts",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.SinglePayout",
-                "type": "Single Payment",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.SignalR",
-                "type": "SignalR Helpers",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Swagger",
-                "type": "Swagger",
                 "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

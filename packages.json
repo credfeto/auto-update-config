@@ -1060,6 +1060,14 @@
                 "exclude": []
         },
         {
+                "packageId": "Microsoft.AspNetCore.TestHost",
+                "type": "Test Infrastructure",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "Microsoft.AspNetCore.Mvc.Testing",
                 "type": "Test Infrastructure",
                 "exact-match": true,
@@ -1078,14 +1086,6 @@
         {
                 "packageId": "Microsoft.AspNetCore.SignalR.StackExchangeRedis",
                 "type": "Redis backplane for SignalR",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Microsoft.AspNetCore.TestHost",
-                "type": "Test Infrastructure",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

@@ -415,14 +415,6 @@
                 "exclude": []
         },
         {
-                "packageId": "Credfeto.Database",
-                "type": "Database support",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "Credfeto.Date",
                 "type": "Date/Time extensions",
                 "exact-match": false,
@@ -1273,6 +1265,14 @@
                 "packageId": "Polly",
                 "type": "Policy based retrying",
                 "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "Credfeto.Database",
+                "type": "Database support",
+                "exact-match": false,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []

@@ -265,14 +265,6 @@
                 "prohibit-version-bump-when-referenced": true
         },
         {
-                "packageId": "AutoBogus.NSubstitute",
-                "type": "NSubstitute extensions for Bogus",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
                 "packageId": "AWSSDK",
                 "type": "AWS SDK",
                 "exact-match": false,
@@ -620,6 +612,14 @@
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true,
+                "exclude": []
+        },
+        {
+                "packageId": "AutoBogus.NSubstitute",
+                "type": "NSubstitute extensions for Bogus",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
                 "exclude": []
         },
         {

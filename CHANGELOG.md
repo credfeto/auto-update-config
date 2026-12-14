@@ -38,8 +38,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
-- Documented that packages.json is ordered by dependency, not alphabetically
-- New packages.json entries are placed in dependency order, dependencies first
+- packages.json is ordered by dependency (dependencies first), documented and applied to new entries
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests

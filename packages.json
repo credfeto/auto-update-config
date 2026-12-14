@@ -1124,7 +1124,7 @@
                 "exclude": []
         },
         {
-                "packageId": "Microsoft.SqlServer.TransactSql.ScriptDom,",
+                "packageId": "Microsoft.SqlServer.TransactSql.ScriptDom",
                 "type": "Microsoft SQL Server Script DomExtensions",
                 "exact-match": true,
                 "version-bump-package": true,

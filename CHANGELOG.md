@@ -35,6 +35,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ### Changed
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
+- TBD - to be finalized after review
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests

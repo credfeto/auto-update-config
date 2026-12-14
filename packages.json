@@ -487,6 +487,14 @@
                 "exclude": []
         },
         {
+                "packageId": "Microsoft.SqlServer.TransactSql.ScriptDom",
+                "type": "Microsoft SQL Server Script DomExtensions",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "Credfeto.Tsql.Formatter",
                 "type": "TSQL Formatting",
                 "exact-match": false,
@@ -1119,14 +1127,6 @@
         {
                 "packageId": "Microsoft.NET.Test.Sdk",
                 "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "Microsoft.SqlServer.TransactSql.ScriptDom",
-                "type": "Microsoft SQL Server Script DomExtensions",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

@@ -377,6 +377,14 @@
                 "exclude": []
         },
         {
+                "packageId": "editorconfig",
+                "type": ".editorconfig loader",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "Credfeto.Tsql.Formatter",
                 "type": "TSQL Formatting",
                 "exact-match": false,
@@ -398,14 +406,6 @@
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true
-        },
-        {
-                "packageId": "editorconfig",
-                "type": ".editorconfig loader",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
         },
         {
                 "packageId": "FluentValidation",

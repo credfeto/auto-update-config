@@ -917,6 +917,14 @@
                 ]
         },
         {
+                "packageId": "FunFair.Ethereum.Calls",
+                "type": "Ethereum Calls",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "FunFair.Keccak",
                 "type": "Keccak hash",
                 "exact-match": true,

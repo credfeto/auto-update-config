@@ -1276,6 +1276,14 @@
                 "exclude": []
         },
         {
+                "packageId": "SkiaSharp.NativeAssets.Linux.NoDependencies",
+                "type": "Graphing native assets",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "ScottPlot",
                 "type": "Graphing",
                 "exact-match": true,
@@ -1414,14 +1422,6 @@
                 "packageId": "SixLabors.ImageSharp",
                 "type": "Image Processing",
                 "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "SkiaSharp.NativeAssets.Linux.NoDependencies",
-                "type": "Graphing native assets",
-                "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
                 "exclude": []

@@ -399,6 +399,14 @@
                 "exclude": []
         },
         {
+                "packageId": "System.Security.Cryptography.Pkcs",
+                "type": "Crypto",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
                 "packageId": "Credfeto.ChangeLog",
                 "type": "Changelog parsing and maintenance",
                 "exact-match": false,
@@ -1079,14 +1087,6 @@
         {
                 "packageId": "Microsoft.AspNetCore.SignalR.StackExchangeRedis",
                 "type": "Redis backplane for SignalR",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "System.Security.Cryptography.Pkcs",
-                "type": "Crypto",
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,

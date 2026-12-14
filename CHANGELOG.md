@@ -44,6 +44,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Removed unused branch protection enforcement code and its tests
 - Removed the retired Credfeto.Random package from packages.json
 - Removed obsolete packages.lst, superseded by packages.json
+- Removed unused System.IO, System.Text, System.Runtime and System.Threading.Tasks prefixes
 ### Deployment Changes
 
 <!--

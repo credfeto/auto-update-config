@@ -441,168 +441,6 @@
                 "exclude": []
         },
         {
-                "packageId": "FunFair.BuildCheck",
-                "type": "DotNet build checker",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.BuildVersion",
-                "type": "DotNet build versioning",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Common",
-                "type": "Common",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Content.Provider",
-                "type": "Content package provider",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Content.Package.Management",
-                "type": "Content package loading an",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Shared.Networks",
-                "type": "Ethereum Networks",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts",
-                "type": "Ethereum Contracts",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Abi",
-                "type": "Ethereum Abi",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts.Erc20",
-                "type": "Ethereum ERC20 Contracts",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Contracts.MultiCall",
-                "type": "Ethereum Multi-Call optimizations",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum.Wallet",
-                "type": "Ethereum Wallet",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Ethereum",
-                "type": "Ethereum",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": [
-                        {
-                                "packageId": "FunFair.Ethereum.Shared.Networks",
-                                "exact-match": true
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Abi",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Calls",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Contracts",
-                                "exact-match": false
-                        },
-                        {
-                                "packageId": "FunFair.Ethereum.Wallet",
-                                "exact-match": false
-                        }
-                ]
-        },
-        {
-                "packageId": "FunFair.Keccak",
-                "type": "Keccak hash",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Random",
-                "type": "Random Number support",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Client",
-                "type": "Client package",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": false,
-                "exclude": []
-        },
-        {
-                "packageId": "FunFair.Test",
-                "type": "Test Infrastructure",
-                "exact-match": false,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": [
-                  {
-                    "packageId": "FunFair.Test.Source.Generator",
-                    "exact-match": true
-                  }
-                  ]
-        },
-        {
-                "packageId": "FunFair.Test.Source.Generator",
-                "type": "Test Infrastructure",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": []
-        },
-        {
                 "packageId": "GitHubActionsTestLogger",
                 "type": "Test Infrastructure",
                 "exact-match": true,
@@ -976,6 +814,168 @@
                 "exact-match": true,
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.BuildCheck",
+                "type": "DotNet build checker",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.BuildVersion",
+                "type": "DotNet build versioning",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Common",
+                "type": "Common",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Content.Provider",
+                "type": "Content package provider",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Content.Package.Management",
+                "type": "Content package loading an",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Shared.Networks",
+                "type": "Ethereum Networks",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Contracts",
+                "type": "Ethereum Contracts",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Abi",
+                "type": "Ethereum Abi",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Contracts.Erc20",
+                "type": "Ethereum ERC20 Contracts",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Contracts.MultiCall",
+                "type": "Ethereum Multi-Call optimizations",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum.Wallet",
+                "type": "Ethereum Wallet",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Ethereum",
+                "type": "Ethereum",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": [
+                        {
+                                "packageId": "FunFair.Ethereum.Shared.Networks",
+                                "exact-match": true
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Abi",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Calls",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Contracts",
+                                "exact-match": false
+                        },
+                        {
+                                "packageId": "FunFair.Ethereum.Wallet",
+                                "exact-match": false
+                        }
+                ]
+        },
+        {
+                "packageId": "FunFair.Keccak",
+                "type": "Keccak hash",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Random",
+                "type": "Random Number support",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Client",
+                "type": "Client package",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": false,
+                "exclude": []
+        },
+        {
+                "packageId": "FunFair.Test",
+                "type": "Test Infrastructure",
+                "exact-match": false,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": true,
+                "exclude": [
+                  {
+                    "packageId": "FunFair.Test.Source.Generator",
+                    "exact-match": true
+                  }
+                  ]
+        },
+        {
+                "packageId": "FunFair.Test.Source.Generator",
+                "type": "Test Infrastructure",
+                "exact-match": true,
+                "version-bump-package": true,
+                "prohibit-version-bump-when-referenced": true,
                 "exclude": []
         },
         {

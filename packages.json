@@ -976,13 +976,5 @@
                 "version-bump-package": true,
                 "prohibit-version-bump-when-referenced": true,
                 "exclude": []
-        },
-        {
-                "packageId": "ErikEJ.DacFX.TSQLSmellSCA",
-                "type": "SQL Rules",
-                "exact-match": true,
-                "version-bump-package": true,
-                "prohibit-version-bump-when-referenced": true,
-                "exclude": []
         }
 ]

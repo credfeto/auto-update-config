@@ -44,6 +44,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Removed the retired Credfeto.Random package from packages.json
 - Removed obsolete packages.lst, superseded by packages.json
 - Removed 70 packages no longer used by any live repo, including System.*, Polly and dead FunFair
+- Removed deprecated ErikEJ.DacFX.TSQLSmellSCA from packages.json
 ### Deployment Changes
 
 <!--

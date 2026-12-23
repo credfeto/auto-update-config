@@ -11,6 +11,7 @@ git@github.com:credfeto/credfeto-database-source-generator.git
 git@github.com:credfeto/credfeto-dev-package-cache.git
 git@github.com:credfeto/credfeto-dhcp.git
 git@github.com:credfeto/credfeto-dispatcher.git
+git@github.com:credfeto/credfeto-dispatcher-docker.git
 git@github.com:credfeto/credfeto-dns.git
 git@github.com:credfeto/credfeto-docker-http-healthcheck-client.git
 git@github.com:credfeto/credfeto-docker-registry.git

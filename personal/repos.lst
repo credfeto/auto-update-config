@@ -24,6 +24,7 @@ git@github.com:credfeto/credfeto-familiar.git
 git@github.com:credfeto/credfeto-flatpak-filter.git
 git@github.com:credfeto/credfeto-gickup.git
 git@github.com:credfeto/credfeto-git-mcp.git
+git@github.com:credfeto/credfeto-git-services-docker.git
 git@github.com:credfeto/credfeto-github-api-proxy.git
 git@github.com:credfeto/credfeto-global-pre-commit.git
 git@github.com:credfeto/credfeto-inbucket.git

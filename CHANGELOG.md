@@ -18,6 +18,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - GitHubActionsTestLogger package to packages.json
 - Sync src/BannedSymbols.txt (C# banned API list) to .NET repos
 - Track 21 more NuGet packages in packages.json, including SkiaSharp and FunFair.Ethereum.Calls
+- Tests for update_repo_settings and update_repo_actions_workflow_permissions
 
 ### Fixed
 - Pass ALWAYS_COLLABORATORS secret to workflow so collaborator invites are actually sent
@@ -38,6 +39,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 - Added obsolete on_new_pr.yml and greetings.yml workflows to personal cleanup list
 - Use shared commit action instead of git-auto-commit-action in build_personal_repos workflow
 - packages.json put in dependency order (FunFair per funfair/repos.lst) and the rule documented
+- GitHub client tests share one recording client helper instead of duplicating it per file
 ### Deprecated
 ### Removed
 - Removed unused branch protection enforcement code and its tests

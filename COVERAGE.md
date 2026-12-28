@@ -12,9 +12,10 @@ n/a (no code)
 
 ## Python
 
-| Package | Line Coverage |
-| --- | --- |
-| **Overall (Python)** | **89.5%** |
+| Package | Line Coverage | Covered | Coverable |
+| --- | --- | --- | --- |
+| auto-update-config | 91.4% | 287 | 314 |
+| **Overall (Python)** | **91.4%** | **287** | **314** |
 
 ## Shell
 
@@ -22,4 +23,4 @@ excluded
 
 ---
 
-Captured at commit `95d72596ab4ffeb0ff2f2a75db36cbd0bb25e870` on 2026-10-21T09:08:50Z.
+Captured at commit `40b26f48a12ce7203f019689fc6035bc1bb97b44` on 2026-12-28.
